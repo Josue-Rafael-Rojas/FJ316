@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4e7e9"/>
+      <stop offset="0.5" stop-color="#bac0c2"/>
+      <stop offset="1" stop-color="#9b9b9b"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="3" fill="#0c1f3b"/>
+  <rect x="5" y="4" width="22" height="17" rx="2" fill="url(#steel)"/>
+  <text x="16" y="17" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="11" font-weight="900" fill="#26529a">FJ</text>
+  <text x="16" y="29" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="8" font-weight="900" fill="#ceb34b">316</text>
+</svg>
